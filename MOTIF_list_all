@@ -1,0 +1,195 @@
+     97     1    5   91
+     1      1   MOTIF0002_14_1-Si-Si-Si-Si-Si
+                MOTIF0002_14_1-Si-Si-Si-Si-Si_with_hook.xsf
+     1      1   MOTIF0001_14_1-Si-Si-Si-Si-Si
+                MOTIF0001_14_1-Si-Si-Si-Si-Si_with_hook.xsf
+     2     80   MOTIF0001_14_80-Si-Si-Si-Si-Si
+                MOTIF0001_14_80-Si-Si-Si-Si-Si_with_hook.xsf
+     3     86   MOTIF0001_14_86-Si-B-Si-Si-Si
+                MOTIF0001_14_86-Si-B-Si-Si-Si_with_hook.xsf
+     4     92   MOTIF0001_5_92-B-Si-Si-Si-Si
+                MOTIF0001_5_92-B-Si-Si-Si-Si_with_hook.xsf
+     5    116   MOTIF0001_14_116-Si-Si-Si-Si-Si
+                MOTIF0001_14_116-Si-Si-Si-Si-Si_with_hook.xsf
+     1      1   MOTIF0003_1_1-H-O
+                MOTIF0003_1_1-H-O_with_hook-Si.xsf
+     2      7   MOTIF0003_1_7-H-Si
+                MOTIF0003_1_7-H-Si_with_hook-O-O-O.xsf
+     3     13   MOTIF0003_1_13-H-Si
+                MOTIF0003_1_13-H-Si_with_hook-H-O-O.xsf
+     4     17   MOTIF0003_14_17-Si-O-O-O-O
+                MOTIF0003_14_17-Si-O-O-O-O_with_hook.xsf
+     5     18   MOTIF0003_14_18-Si-O-O-O-O
+                MOTIF0003_14_18-Si-O-O-O-O_with_hook.xsf
+     6     19   MOTIF0003_14_19-Si-H-O-O-O
+                MOTIF0003_14_19-Si-H-O-O-O_with_hook.xsf
+     7     20   MOTIF0003_14_20-Si-O-O-O-O
+                MOTIF0003_14_20-Si-O-O-O-O_with_hook.xsf
+     8     21   MOTIF0003_14_21-Si-O-O-O-O
+                MOTIF0003_14_21-Si-O-O-O-O_with_hook.xsf
+     9     23   MOTIF0003_14_23-Si-O-O-O-O
+                MOTIF0003_14_23-Si-O-O-O-O_with_hook.xsf
+    10     25   MOTIF0003_14_25-Si-O-O-O-O
+                MOTIF0003_14_25-Si-O-O-O-O_with_hook.xsf
+    11     28   MOTIF0003_14_28-Si-H-O-O-O
+                MOTIF0003_14_28-Si-H-O-O-O_with_hook.xsf
+    12     30   MOTIF0003_14_30-Si-H-O-O-O
+                MOTIF0003_14_30-Si-H-O-O-O_with_hook.xsf
+    13     31   MOTIF0003_14_31-Si-Si-Si-Si-Si
+                MOTIF0003_14_31-Si-Si-Si-Si-Si_with_hook.xsf
+    14     33   MOTIF0003_14_33-Si-Si-Si-Si-Si
+                MOTIF0003_14_33-Si-Si-Si-Si-Si_with_hook.xsf
+    15     40   MOTIF0003_14_40-Si-Si-Si-Si-Si
+                MOTIF0003_14_40-Si-Si-Si-Si-Si_with_hook.xsf
+    16     41   MOTIF0003_14_41-Si-Si-Si-Si-Si
+                MOTIF0003_14_41-Si-Si-Si-Si-Si_with_hook.xsf
+    17     42   MOTIF0003_14_42-Si-Si-Si-Si-Si
+                MOTIF0003_14_42-Si-Si-Si-Si-Si_with_hook.xsf
+    18     43   MOTIF0003_14_43-Si-Si-Si-Si-Si
+                MOTIF0003_14_43-Si-Si-Si-Si-Si_with_hook.xsf
+    19     45   MOTIF0003_14_45-Si-Si-Si-Si-Si
+                MOTIF0003_14_45-Si-Si-Si-Si-Si_with_hook.xsf
+    20     47   MOTIF0003_14_47-Si-Si-Si-Si-Si
+                MOTIF0003_14_47-Si-Si-Si-Si-Si_with_hook.xsf
+    21     48   MOTIF0003_14_48-Si-Si-Si-Si-Si
+                MOTIF0003_14_48-Si-Si-Si-Si-Si_with_hook.xsf
+    22     49   MOTIF0003_14_49-Si-O-O-Si-Si
+                MOTIF0003_14_49-Si-O-O-Si-Si_with_hook.xsf
+    23     50   MOTIF0003_14_50-Si-O-O-Si-Si
+                MOTIF0003_14_50-Si-O-O-Si-Si_with_hook.xsf
+    24     51   MOTIF0003_14_51-Si-O-O-Si-Si
+                MOTIF0003_14_51-Si-O-O-Si-Si_with_hook.xsf
+    25     52   MOTIF0003_14_52-Si-O-O-Si-Si
+                MOTIF0003_14_52-Si-O-O-Si-Si_with_hook.xsf
+    26     53   MOTIF0003_14_53-Si-O-O-Si-Si
+                MOTIF0003_14_53-Si-O-O-Si-Si_with_hook.xsf
+    27     54   MOTIF0003_14_54-Si-O-O-Si-Si
+                MOTIF0003_14_54-Si-O-O-Si-Si_with_hook.xsf
+    28     55   MOTIF0003_14_55-Si-O-O-O-O
+                MOTIF0003_14_55-Si-O-O-O-O_with_hook.xsf
+    29     59   MOTIF0003_14_59-Si-O-O-O-O
+                MOTIF0003_14_59-Si-O-O-O-O_with_hook.xsf
+    30     62   MOTIF0003_14_62-Si-O-O-O-O
+                MOTIF0003_14_62-Si-O-O-O-O_with_hook.xsf
+    31     65   MOTIF0003_14_65-Si-O-O-O-O
+                MOTIF0003_14_65-Si-O-O-O-O_with_hook.xsf
+    32     70   MOTIF0003_14_70-Si-O-O-O-O
+                MOTIF0003_14_70-Si-O-O-O-O_with_hook.xsf
+    33     72   MOTIF0003_14_72-Si-O-O-O-O
+                MOTIF0003_14_72-Si-O-O-O-O_with_hook.xsf
+    34    104   MOTIF0003_14_104-Si-H-O-O-O
+                MOTIF0003_14_104-Si-H-O-O-O_with_hook.xsf
+    35    106   MOTIF0003_14_106-Si-O-O-O-O
+                MOTIF0003_14_106-Si-O-O-O-O_with_hook.xsf
+    36    108   MOTIF0003_14_108-Si-O-O-O-O
+                MOTIF0003_14_108-Si-O-O-O-O_with_hook.xsf
+    37    113   MOTIF0003_14_113-Si-H-H-O-O
+                MOTIF0003_14_113-Si-H-H-O-O_with_hook.xsf
+    38    125   MOTIF0003_14_125-Si-Si-Si-Si-Si
+                MOTIF0003_14_125-Si-Si-Si-Si-Si_with_hook.xsf
+    39    128   MOTIF0003_14_128-Si-Si-Si-Si-Si
+                MOTIF0003_14_128-Si-Si-Si-Si-Si_with_hook.xsf
+    40    129   MOTIF0003_14_129-Si-Si-Si-Si-Si
+                MOTIF0003_14_129-Si-Si-Si-Si-Si_with_hook.xsf
+    41    131   MOTIF0003_14_131-Si-Si-Si-Si-Si
+                MOTIF0003_14_131-Si-Si-Si-Si-Si_with_hook.xsf
+    42    133   MOTIF0003_14_133-Si-O-O-Si-Si
+                MOTIF0003_14_133-Si-O-O-Si-Si_with_hook.xsf
+    43    134   MOTIF0003_14_134-Si-O-O-Si-Si
+                MOTIF0003_14_134-Si-O-O-Si-Si_with_hook.xsf
+    44    135   MOTIF0003_14_135-Si-O-O-Si-Si
+                MOTIF0003_14_135-Si-O-O-Si-Si_with_hook.xsf
+    45    136   MOTIF0003_14_136-Si-O-O-Si-Si
+                MOTIF0003_14_136-Si-O-O-Si-Si_with_hook.xsf
+    46    137   MOTIF0003_14_137-Si-O-O-Si-Si
+                MOTIF0003_14_137-Si-O-O-Si-Si_with_hook.xsf
+    47    138   MOTIF0003_14_138-Si-O-O-Si-Si
+                MOTIF0003_14_138-Si-O-O-Si-Si_with_hook.xsf
+    48    139   MOTIF0003_14_139-Si-O-O-Si-Si
+                MOTIF0003_14_139-Si-O-O-Si-Si_with_hook.xsf
+    49    140   MOTIF0003_14_140-Si-O-O-Si-Si
+                MOTIF0003_14_140-Si-O-O-Si-Si_with_hook.xsf
+    50    142   MOTIF0003_14_142-Si-O-O-Si-Si
+                MOTIF0003_14_142-Si-O-O-Si-Si_with_hook.xsf
+    51    143   MOTIF0003_14_143-Si-O-O-Si-Si
+                MOTIF0003_14_143-Si-O-O-Si-Si_with_hook.xsf
+    52    144   MOTIF0003_14_144-Si-O-O-Si-Si
+                MOTIF0003_14_144-Si-O-O-Si-Si_with_hook.xsf
+    53    149   MOTIF0003_14_149-Si-O-O-O-O
+                MOTIF0003_14_149-Si-O-O-O-O_with_hook.xsf
+    54    150   MOTIF0003_14_150-Si-O-O-O-O
+                MOTIF0003_14_150-Si-O-O-O-O_with_hook.xsf
+    55    152   MOTIF0003_14_152-Si-O-O-O-O
+                MOTIF0003_14_152-Si-O-O-O-O_with_hook.xsf
+    56    159   MOTIF0003_14_159-Si-O-O-O-O
+                MOTIF0003_14_159-Si-O-O-O-O_with_hook.xsf
+    57    160   MOTIF0003_14_160-Si-O-O-O-O
+                MOTIF0003_14_160-Si-O-O-O-O_with_hook.xsf
+    58    161   MOTIF0003_14_161-Si-O-O-O-O
+                MOTIF0003_14_161-Si-O-O-O-O_with_hook.xsf
+    59    172   MOTIF0003_14_172-Si-O-O-O-O
+                MOTIF0003_14_172-Si-O-O-O-O_with_hook.xsf
+    60    192   MOTIF0003_8_192-O-Si-Si
+                MOTIF0003_8_192-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    61    196   MOTIF0003_8_196-O-Si-Si
+                MOTIF0003_8_196-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    62    197   MOTIF0003_8_197-O-Si-Si
+                MOTIF0003_8_197-O-Si-Si_with_hook-H-O-O-O-O-O.xsf
+    63    199   MOTIF0003_8_199-O-H-Si
+                MOTIF0003_8_199-O-H-Si_with_hook-H-O-O.xsf
+    64    200   MOTIF0003_8_200-O-Si-Si
+                MOTIF0003_8_200-O-Si-Si_with_hook-H-O-O-H-O-O.xsf
+    65    201   MOTIF0003_8_201-O-H-Si
+                MOTIF0003_8_201-O-H-Si_with_hook-O-O-O.xsf
+    66    203   MOTIF0003_8_203-O-Si-Si
+                MOTIF0003_8_203-O-Si-Si_with_hook-H-H-O-O-O-O.xsf
+    67    204   MOTIF0003_8_204-O-Si-Si
+                MOTIF0003_8_204-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    68    206   MOTIF0003_8_206-O-Si-Si
+                MOTIF0003_8_206-O-Si-Si_with_hook-H-O-O-H-O-O.xsf
+    69    207   MOTIF0003_8_207-O-Si-Si
+                MOTIF0003_8_207-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    70    209   MOTIF0003_8_209-O-Si-Si
+                MOTIF0003_8_209-O-Si-Si_with_hook-O-O-O-H-O-O.xsf
+    71    210   MOTIF0003_8_210-O-Si-Si
+                MOTIF0003_8_210-O-Si-Si_with_hook-O-O-O-H-O-O.xsf
+    72    213   MOTIF0003_8_213-O-Si-Si
+                MOTIF0003_8_213-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    73    217   MOTIF0003_8_217-O-Si-Si
+                MOTIF0003_8_217-O-Si-Si_with_hook-O-Si-Si-O-Si-Si.xsf
+    74    219   MOTIF0003_8_219-O-Si-Si
+                MOTIF0003_8_219-O-Si-Si_with_hook-O-Si-Si-O-Si-Si.xsf
+    75    220   MOTIF0003_8_220-O-Si-Si
+                MOTIF0003_8_220-O-Si-Si_with_hook-O-O-O-O-Si-Si.xsf
+    76    221   MOTIF0003_8_221-O-Si-Si
+                MOTIF0003_8_221-O-Si-Si_with_hook-O-O-O-O-Si-Si.xsf
+    77    224   MOTIF0003_8_224-O-Si-Si
+                MOTIF0003_8_224-O-Si-Si_with_hook-O-O-O-O-Si-Si.xsf
+    78    226   MOTIF0003_8_226-O-Si-Si
+                MOTIF0003_8_226-O-Si-Si_with_hook-O-O-O-O-Si-Si.xsf
+    79    229   MOTIF0003_8_229-O-Si-Si
+                MOTIF0003_8_229-O-Si-Si_with_hook-O-O-O-O-Si-Si.xsf
+    80    235   MOTIF0003_8_235-O-Si-Si
+                MOTIF0003_8_235-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    81    236   MOTIF0003_8_236-O-Si-Si
+                MOTIF0003_8_236-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    82    239   MOTIF0003_8_239-O-Si-Si
+                MOTIF0003_8_239-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    83    261   MOTIF0003_8_261-O-Si-Si
+                MOTIF0003_8_261-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
+    84    284   MOTIF0003_8_284-O-Si-Si
+                MOTIF0003_8_284-O-Si-Si_with_hook-O-O-O-H-H-O.xsf
+    85    286   MOTIF0003_8_286-O-Si-Si
+                MOTIF0003_8_286-O-Si-Si_with_hook-H-O-O-O-O-O.xsf
+    86    296   MOTIF0003_8_296-O-Si-Si
+                MOTIF0003_8_296-O-Si-Si_with_hook-H-H-O-H-O-O.xsf
+    87    304   MOTIF0003_8_304-O-Si-Si
+                MOTIF0003_8_304-O-Si-Si_with_hook-O-O-O-H-O-O.xsf
+    88    312   MOTIF0003_8_312-O-Si-Si
+                MOTIF0003_8_312-O-Si-Si_with_hook-O-Si-Si-O-Si-Si.xsf
+    89    318   MOTIF0003_8_318-O-Si-Si
+                MOTIF0003_8_318-O-Si-Si_with_hook-O-O-O-O-Si-Si.xsf
+    90    323   MOTIF0003_8_323-O-Si-Si
+                MOTIF0003_8_323-O-Si-Si_with_hook-O-O-O-O-Si-Si.xsf
+    91    373   MOTIF0003_8_373-O-Si-Si
+                MOTIF0003_8_373-O-Si-Si_with_hook-O-O-O-O-O-O.xsf
